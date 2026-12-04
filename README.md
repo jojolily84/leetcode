@@ -45,7 +45,7 @@
 | 164 | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | py | Array, Sorting, Bucket Sort, Radix Sort, Pigeonhole Principle | Medium |
 | 173 | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | py | Stack, Tree, Design, Binary Search Tree, Binary Tree, Iterator | Medium |
 | 175 | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | py | Database | Easy |
-| 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | sql | Database | Easy |
+| 197 | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | md | Database | Easy |
 | 200 | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | py | Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix | Medium |
 | 202 | [Happy Number](https://leetcode.com/problems/happy-number/) | py | Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm | Easy |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | py | Hash Table, String | Easy |
@@ -70,12 +70,12 @@
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | py | Array, Binary Search, Dynamic Programming, Greedy, Prefix Sum | Hard |
 | 450 | [Delete Node in a BST](https://leetcode.com/problems/delete-node-in-a-bst/) | py | Tree, Binary Search Tree, Binary Tree | Medium |
 | 454 | [4Sum II](https://leetcode.com/problems/4sum-ii/) | py | Array, Hash Table | Medium |
-| 511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) | sql | Database | Easy |
+| 511 | [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) | md | Database | Easy |
 | 542 | [01 Matrix](https://leetcode.com/problems/01-matrix/) | py | Array, Dynamic Programming, Breadth-First Search, Matrix | Medium |
-| 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | sql | Database | Easy |
-| 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | sql | Database | Easy |
-| 586 | [Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) | sql | Database | Easy |
-| 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | sql | Database | Easy |
+| 577 | [Employee Bonus](https://leetcode.com/problems/employee-bonus/) | md | Database | Easy |
+| 584 | [Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | md | Database | Easy |
+| 586 | [Customer Placing the Largest Number of Orders](https://leetcode.com/problems/customer-placing-the-largest-number-of-orders/) | md | Database | Easy |
+| 595 | [Big Countries](https://leetcode.com/problems/big-countries/) | md | Database | Easy |
 | 596 | [Classes With at Least 5 Students](https://leetcode.com/problems/classes-with-at-least-5-students/) | py | Database | Easy |
 | 599 | [Minimum Index Sum of Two Lists](https://leetcode.com/problems/minimum-index-sum-of-two-lists/) | py | Array, Hash Table, String | Easy |
 | 622 | [Design Circular Queue](https://leetcode.com/problems/design-circular-queue/) | py | Array, Linked List, Design, Queue | Medium |
